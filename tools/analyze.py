@@ -54,8 +54,9 @@ write("affordability_municipios.geojson",
       {"type":"FeatureCollection","features":feats},
       {"catalog":"comunidad-madrid","dataset":"1004050 (Valor tasado vivienda libre €/m², Base 2005) + idem_v_municipios",
        "note":"latest year with municipal data; €/m² appraisal value; geometry simplified 50m, EPSG:25830→4326"})
+_slim = lambda r: {"nombre": r["nombre"], "eur_m2": r["eur_m2"]}
 findings["affordability"] = {"n_munis_with_value": len(geo),
-    "most_expensive": geo[:3], "cheapest": geo[-3:]}
+    "most_expensive": [_slim(r) for r in geo[:3]], "cheapest": [_slim(r) for r in geo[-3:]]}
 
 # ---------- 2. The squeeze: price up vs new-build supply collapsed (region time series) ----------
 print("[2] squeeze time series (price vs new-build permits)")
@@ -111,6 +112,56 @@ tx = duck(f"""SELECT TRY_CAST("Año" AS INT) yr, round(sum(TRY_CAST(Valor AS DOU
   WHERE Concepto='Transacciones inmobiliarias de viviendas' AND Valor<>'-' GROUP BY 1 ORDER BY 1;""")
 write("transactions_timeseries.json", {"rows": tx},
       {"catalog":"comunidad-madrid","dataset":"1005017 (Transacciones inmobiliarias de viviendas)"})
+
+# ---------- 6. Affordability ratio: price of a 90 m² Madrid flat / annual household income ----------
+print("[6] affordability ratio (years of household income for a 90 m² flat)")
+inc = duck(f"""SELECT TRY_CAST("Año" AS INT) yr, TRY_CAST(Valor AS DOUBLE) eur_hogar
+  FROM read_parquet('{CM}/data/parquet_tab/1916304.parquet')
+  WHERE Concepto='Renta anual neta media por hogar' AND Valor<>'-' ORDER BY yr;""")
+pmap = {r["yr"]: r["eur_m2"] for r in price}
+ratio = [{"yr": r["yr"], "income": round(r["eur_hogar"]),
+          "flat_90m2": round(90*pmap[r["yr"]]) if r["yr"] in pmap else None,
+          "years_of_income": round(90*pmap[r["yr"]]/r["eur_hogar"],1) if r["yr"] in pmap else None}
+         for r in inc if r["yr"] in pmap]
+write("affordability_ratio.json", {"rows": ratio},
+      {"catalog":"comunidad-madrid",
+       "datasets":{"price":"1004050 (valor tasado €/m², Madrid)","income":"1916304 (Renta anual neta media por hogar)"},
+       "note":"years_of_income = (90 m² × €/m²) ÷ median annual household net income"})
+if ratio: findings["afford_ratio"] = {"latest": ratio[-1], "earliest": ratio[0]}
+
+# ---------- 7. Supply mix: free vs protected housing started (region) ----------
+print("[7] free vs protected housing started")
+free = duck(f"""SELECT TRY_CAST("Año" AS INT) yr, round(TRY_CAST(Valor AS DOUBLE)) libre_iniciada
+  FROM read_parquet('{CM}/data/parquet_tab/1006046.parquet')
+  WHERE Concepto='Vivienda libre iniciada' AND Valor<>'-' ORDER BY yr;""")
+prot = duck(f"""SELECT TRY_CAST("Año" AS INT) yr, round(TRY_CAST(Valor AS DOUBLE)) protegida
+  FROM read_parquet('{CM}/data/parquet_tab/1006047.parquet')
+  WHERE Concepto='Calificaciones provisionales de vivienda protegida según planes estatales y autonómicos'
+    AND Valor<>'-' ORDER BY yr;""")
+write("supply_mix.json", {"free_started": free, "protected_qualified": prot},
+      {"catalog":"comunidad-madrid","datasets":{"free":"1006046 (Viviendas libres iniciadas)","protected":"1006047 (Calificaciones provisionales vivienda protegida, planes estatales+autonómicos)"},
+       "note":"latest year may be partial (year-to-date); protected output is volatile year to year"})
+# honest summary: median protected as a share of free over the last complete decade, not a single noisy year
+if free and prot:
+    fl={r["yr"]:r["libre_iniciada"] for r in free}; pr={r["yr"]:r["protegida"] for r in prot}
+    yrs=[y for y in sorted(set(fl)&set(pr)) if 2014<=y<=2024 and fl[y]]
+    shares=sorted(round(100*pr[y]/fl[y],1) for y in yrs)
+    if shares:
+        findings["supply_mix"]={"period":f"{yrs[0]}-{yrs[-1]}",
+            "median_protected_pct_of_free": shares[len(shares)//2],
+            "range_pct":[shares[0],shares[-1]], "note":"protected share of free starts is volatile"}
+
+# ---------- 8. Rent index by city district (Base 2015) — broad ~24% rise since 2015 ----------
+print("[8] rent index by city district")
+dist = duck(f"""
+WITH y AS (SELECT max("Año") m FROM read_parquet('{CM}/data/parquet_tab/1934430.parquet') WHERE Valor<>'-')
+SELECT trim(regexp_extract(Concepto,'distrito de (.*) del municipio',1)) distrito,
+       round(TRY_CAST(Valor AS DOUBLE),1) idx_base2015
+FROM read_parquet('{CM}/data/parquet_tab/1934430.parquet'), y
+WHERE "Año"=y.m AND TRY_CAST(Valor AS DOUBLE) IS NOT NULL AND Concepto ILIKE '%distrito de %'
+ORDER BY idx_base2015 DESC;""")
+write("rent_index_district.json", {"rows": dist},
+      {"catalog":"comunidad-madrid","dataset":"1934430 (Índice precios alquiler por distritos, Base 2015=100)"})
 
 (OUT/"_findings.json").write_text(json.dumps(findings, ensure_ascii=False, indent=1))
 print("\n=== HEADLINE FINDINGS ===")

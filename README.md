@@ -14,14 +14,16 @@ mid-2000s rate — and within the city the rent burden concentrates in the centr
 
 ## Reproduce
 ```bash
-python3 tools/analyze.py     # runs the federated DuckDB queries → data/*.json + data/*.geojson
+python3 tools/analyze.py     # federated DuckDB queries over both catalogs → data/*.json + data/*.geojson
+python3 tools/fetch_vut.py   # city zoom: licensed tourist dwellings (VUT) by district
 ```
 Every query is in **[`QUERIES.md`](QUERIES.md)**; every output JSON carries a `_provenance` block.
 
 ## Status
-**Analysis phase complete** — figures validated in `data/`. Presentation (scrollytelling page vs full
-Helsinki-style federation webapp) is the next step. Open items in `FINDINGS.md` (city tourist-flat overlay,
-affordability *ratio* vs income, current rent index).
+**Analysis phase complete (deepened)** — 9 figures validated in `data/`: affordability map, the squeeze
+(price vs permits), affordability ratio (×income), city rent by postal code, rent index by district,
+supply mix, and the VUT tourist-flat city zoom. Presentation (scrollytelling page vs full Helsinki-style
+federation webapp) is the next step — see `FINDINGS.md` for the open items.
 
 ## Layout
 ```

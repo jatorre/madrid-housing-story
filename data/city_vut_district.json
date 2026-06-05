@@ -1,0 +1,148 @@
+{
+ "_provenance": {
+  "catalog": "city-of-madrid (open data #300694, not yet materialized in catalog)",
+  "dataset": "Viviendas de uso turístico con licencia (XLSX) + comunidad 1934430 (rent index by district)",
+  "caveat": "LICENSED VUT only — undercounts the real short-term-rental stock"
+ },
+ "total_licensed_vut": 995,
+ "rows": [
+  {
+   "distrito": "CENTRO",
+   "vut_licencias": 174,
+   "vut_unidades": 218,
+   "rent_idx_2015": null
+  },
+  {
+   "distrito": "TETUAN",
+   "vut_licencias": 122,
+   "vut_unidades": 177,
+   "rent_idx_2015": 124.3
+  },
+  {
+   "distrito": "CIUDAD LINEAL",
+   "vut_licencias": 104,
+   "vut_unidades": 133,
+   "rent_idx_2015": 121.3
+  },
+  {
+   "distrito": "ARGANZUELA",
+   "vut_licencias": 85,
+   "vut_unidades": 121,
+   "rent_idx_2015": 123.2
+  },
+  {
+   "distrito": "CARABANCHEL",
+   "vut_licencias": 58,
+   "vut_unidades": 84,
+   "rent_idx_2015": 123.4
+  },
+  {
+   "distrito": "PUENTE DE VALLECAS",
+   "vut_licencias": 53,
+   "vut_unidades": 79,
+   "rent_idx_2015": 123.6
+  },
+  {
+   "distrito": "SALAMANCA",
+   "vut_licencias": 48,
+   "vut_unidades": 79,
+   "rent_idx_2015": 123.8
+  },
+  {
+   "distrito": "LATINA",
+   "vut_licencias": 48,
+   "vut_unidades": 66,
+   "rent_idx_2015": 122.5
+  },
+  {
+   "distrito": "CHAMBERI",
+   "vut_licencias": 45,
+   "vut_unidades": 60,
+   "rent_idx_2015": 124.1
+  },
+  {
+   "distrito": "CHAMARTIN",
+   "vut_licencias": 41,
+   "vut_unidades": 109,
+   "rent_idx_2015": 123.1
+  },
+  {
+   "distrito": "FUENCARRAL-EL PARDO",
+   "vut_licencias": 39,
+   "vut_unidades": 49,
+   "rent_idx_2015": 120.9
+  },
+  {
+   "distrito": "USERA",
+   "vut_licencias": 39,
+   "vut_unidades": 48,
+   "rent_idx_2015": 122.5
+  },
+  {
+   "distrito": "RETIRO",
+   "vut_licencias": 33,
+   "vut_unidades": 40,
+   "rent_idx_2015": 123.2
+  },
+  {
+   "distrito": "MONCLOA-ARAVACA",
+   "vut_licencias": 22,
+   "vut_unidades": 24,
+   "rent_idx_2015": 121.0
+  },
+  {
+   "distrito": "HORTALEZA",
+   "vut_licencias": 22,
+   "vut_unidades": 28,
+   "rent_idx_2015": 121.2
+  },
+  {
+   "distrito": "VILLAVERDE",
+   "vut_licencias": 16,
+   "vut_unidades": 17,
+   "rent_idx_2015": 121.2
+  },
+  {
+   "distrito": "MORATALAZ",
+   "vut_licencias": 12,
+   "vut_unidades": 16,
+   "rent_idx_2015": 122.5
+  },
+  {
+   "distrito": "BARAJAS",
+   "vut_licencias": 10,
+   "vut_unidades": 17,
+   "rent_idx_2015": 119.5
+  },
+  {
+   "distrito": "SAN BLAS - CANILLEJAS",
+   "vut_licencias": 10,
+   "vut_unidades": 17,
+   "rent_idx_2015": null
+  },
+  {
+   "distrito": "VICALVARO",
+   "vut_licencias": 6,
+   "vut_unidades": 7,
+   "rent_idx_2015": 122.0
+  },
+  {
+   "distrito": "VILLA DE VALLECAS",
+   "vut_licencias": 6,
+   "vut_unidades": 9,
+   "rent_idx_2015": 124.0
+  },
+  {
+   "distrito": "SAN BLAS-CANILLEJAS",
+   "vut_licencias": 1,
+   "vut_unidades": 1,
+   "rent_idx_2015": 122.0
+  },
+  {
+   "distrito": "FUENCARRAL - EL PARDO",
+   "vut_licencias": 1,
+   "vut_unidades": 3,
+   "rent_idx_2015": null
+  }
+ ]
+}

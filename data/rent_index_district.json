@@ -1,0 +1,88 @@
+{
+ "_provenance": {
+  "catalog": "comunidad-madrid",
+  "dataset": "1934430 (Índice precios alquiler por distritos, Base 2015=100)"
+ },
+ "rows": [
+  {
+   "distrito": "Tetuán",
+   "idx_base2015": 124.3
+  },
+  {
+   "distrito": "Chamberí",
+   "idx_base2015": 124.1
+  },
+  {
+   "distrito": "Villa de Vallecas",
+   "idx_base2015": 124.0
+  },
+  {
+   "distrito": "Salamanca",
+   "idx_base2015": 123.8
+  },
+  {
+   "distrito": "Puente de Vallecas",
+   "idx_base2015": 123.6
+  },
+  {
+   "distrito": "Carabanchel",
+   "idx_base2015": 123.4
+  },
+  {
+   "distrito": "Arganzuela",
+   "idx_base2015": 123.2
+  },
+  {
+   "distrito": "Retiro",
+   "idx_base2015": 123.2
+  },
+  {
+   "distrito": "Chamartín",
+   "idx_base2015": 123.1
+  },
+  {
+   "distrito": "Usera",
+   "idx_base2015": 122.5
+  },
+  {
+   "distrito": "Latina",
+   "idx_base2015": 122.5
+  },
+  {
+   "distrito": "Moratalaz",
+   "idx_base2015": 122.5
+  },
+  {
+   "distrito": "Vicálvaro",
+   "idx_base2015": 122.0
+  },
+  {
+   "distrito": "San Blas-Canillejas",
+   "idx_base2015": 122.0
+  },
+  {
+   "distrito": "Ciudad Lineal",
+   "idx_base2015": 121.3
+  },
+  {
+   "distrito": "Hortaleza",
+   "idx_base2015": 121.2
+  },
+  {
+   "distrito": "Villaverde",
+   "idx_base2015": 121.2
+  },
+  {
+   "distrito": "Moncloa-Aravaca",
+   "idx_base2015": 121.0
+  },
+  {
+   "distrito": "Fuencarral-El Pardo",
+   "idx_base2015": 120.9
+  },
+  {
+   "distrito": "Barajas",
+   "idx_base2015": 119.5
+  }
+ ]
+}

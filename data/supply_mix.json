@@ -1,0 +1,294 @@
+{
+ "_provenance": {
+  "catalog": "comunidad-madrid",
+  "datasets": {
+   "free": "1006046 (Viviendas libres iniciadas)",
+   "protected": "1006047 (Calificaciones provisionales vivienda protegida, planes estatales+autonómicos)"
+  },
+  "note": "latest year may be partial (year-to-date); protected output is volatile year to year"
+ },
+ "free_started": [
+  {
+   "yr": 1991,
+   "libre_iniciada": 15334.0
+  },
+  {
+   "yr": 1992,
+   "libre_iniciada": 10589.0
+  },
+  {
+   "yr": 1993,
+   "libre_iniciada": 13702.0
+  },
+  {
+   "yr": 1994,
+   "libre_iniciada": 19009.0
+  },
+  {
+   "yr": 1995,
+   "libre_iniciada": 30008.0
+  },
+  {
+   "yr": 1996,
+   "libre_iniciada": 31990.0
+  },
+  {
+   "yr": 1997,
+   "libre_iniciada": 26169.0
+  },
+  {
+   "yr": 1998,
+   "libre_iniciada": 30511.0
+  },
+  {
+   "yr": 1999,
+   "libre_iniciada": 35301.0
+  },
+  {
+   "yr": 2000,
+   "libre_iniciada": 34888.0
+  },
+  {
+   "yr": 2001,
+   "libre_iniciada": 39969.0
+  },
+  {
+   "yr": 2002,
+   "libre_iniciada": 48267.0
+  },
+  {
+   "yr": 2003,
+   "libre_iniciada": 40226.0
+  },
+  {
+   "yr": 2004,
+   "libre_iniciada": 60113.0
+  },
+  {
+   "yr": 2005,
+   "libre_iniciada": 48936.0
+  },
+  {
+   "yr": 2006,
+   "libre_iniciada": 51586.0
+  },
+  {
+   "yr": 2007,
+   "libre_iniciada": 30540.0
+  },
+  {
+   "yr": 2008,
+   "libre_iniciada": 13226.0
+  },
+  {
+   "yr": 2009,
+   "libre_iniciada": 4680.0
+  },
+  {
+   "yr": 2010,
+   "libre_iniciada": 4713.0
+  },
+  {
+   "yr": 2011,
+   "libre_iniciada": 5252.0
+  },
+  {
+   "yr": 2012,
+   "libre_iniciada": 3547.0
+  },
+  {
+   "yr": 2013,
+   "libre_iniciada": 3340.0
+  },
+  {
+   "yr": 2014,
+   "libre_iniciada": 5374.0
+  },
+  {
+   "yr": 2015,
+   "libre_iniciada": 9121.0
+  },
+  {
+   "yr": 2016,
+   "libre_iniciada": 11156.0
+  },
+  {
+   "yr": 2017,
+   "libre_iniciada": 16811.0
+  },
+  {
+   "yr": 2018,
+   "libre_iniciada": 17983.0
+  },
+  {
+   "yr": 2019,
+   "libre_iniciada": 19419.0
+  },
+  {
+   "yr": 2020,
+   "libre_iniciada": 14443.0
+  },
+  {
+   "yr": 2021,
+   "libre_iniciada": 20605.0
+  },
+  {
+   "yr": 2022,
+   "libre_iniciada": 16106.0
+  },
+  {
+   "yr": 2023,
+   "libre_iniciada": 14950.0
+  },
+  {
+   "yr": 2024,
+   "libre_iniciada": 18412.0
+  },
+  {
+   "yr": 2025,
+   "libre_iniciada": 17718.0
+  }
+ ],
+ "protected_qualified": [
+  {
+   "yr": 1991,
+   "protegida": 13945.0
+  },
+  {
+   "yr": 1992,
+   "protegida": 14876.0
+  },
+  {
+   "yr": 1993,
+   "protegida": 9278.0
+  },
+  {
+   "yr": 1994,
+   "protegida": 6644.0
+  },
+  {
+   "yr": 1995,
+   "protegida": 20216.0
+  },
+  {
+   "yr": 1996,
+   "protegida": 6911.0
+  },
+  {
+   "yr": 1997,
+   "protegida": 7477.0
+  },
+  {
+   "yr": 1998,
+   "protegida": 3876.0
+  },
+  {
+   "yr": 1999,
+   "protegida": 1610.0
+  },
+  {
+   "yr": 2000,
+   "protegida": 1501.0
+  },
+  {
+   "yr": 2001,
+   "protegida": 1861.0
+  },
+  {
+   "yr": 2002,
+   "protegida": 995.0
+  },
+  {
+   "yr": 2003,
+   "protegida": 12839.0
+  },
+  {
+   "yr": 2004,
+   "protegida": 16841.0
+  },
+  {
+   "yr": 2005,
+   "protegida": 20662.0
+  },
+  {
+   "yr": 2006,
+   "protegida": 23031.0
+  },
+  {
+   "yr": 2007,
+   "protegida": 23504.0
+  },
+  {
+   "yr": 2008,
+   "protegida": 23514.0
+  },
+  {
+   "yr": 2009,
+   "protegida": 15086.0
+  },
+  {
+   "yr": 2010,
+   "protegida": 7661.0
+  },
+  {
+   "yr": 2011,
+   "protegida": 8211.0
+  },
+  {
+   "yr": 2012,
+   "protegida": 4437.0
+  },
+  {
+   "yr": 2013,
+   "protegida": 2979.0
+  },
+  {
+   "yr": 2014,
+   "protegida": 1591.0
+  },
+  {
+   "yr": 2015,
+   "protegida": 1188.0
+  },
+  {
+   "yr": 2016,
+   "protegida": 2652.0
+  },
+  {
+   "yr": 2017,
+   "protegida": 3016.0
+  },
+  {
+   "yr": 2018,
+   "protegida": 4942.0
+  },
+  {
+   "yr": 2019,
+   "protegida": 3751.0
+  },
+  {
+   "yr": 2020,
+   "protegida": 3601.0
+  },
+  {
+   "yr": 2021,
+   "protegida": 4016.0
+  },
+  {
+   "yr": 2022,
+   "protegida": 3225.0
+  },
+  {
+   "yr": 2023,
+   "protegida": 1854.0
+  },
+  {
+   "yr": 2024,
+   "protegida": 12648.0
+  },
+  {
+   "yr": 2025,
+   "protegida": 2883.0
+  }
+ ]
+}

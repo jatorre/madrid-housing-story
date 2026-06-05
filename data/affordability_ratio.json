@@ -1,0 +1,114 @@
+{
+ "_provenance": {
+  "catalog": "comunidad-madrid",
+  "datasets": {
+   "price": "1004050 (valor tasado €/m², Madrid)",
+   "income": "1916304 (Renta anual neta media por hogar)"
+  },
+  "note": "years_of_income = (90 m² × €/m²) ÷ median annual household net income"
+ },
+ "rows": [
+  {
+   "yr": 2009,
+   "income": 36401,
+   "flat_90m2": 307980,
+   "years_of_income": 8.5
+  },
+  {
+   "yr": 2010,
+   "income": 35452,
+   "flat_90m2": 288450,
+   "years_of_income": 8.1
+  },
+  {
+   "yr": 2011,
+   "income": 34529,
+   "flat_90m2": 259470,
+   "years_of_income": 7.5
+  },
+  {
+   "yr": 2012,
+   "income": 33917,
+   "flat_90m2": 232380,
+   "years_of_income": 6.9
+  },
+  {
+   "yr": 2013,
+   "income": 32632,
+   "flat_90m2": 218880,
+   "years_of_income": 6.7
+  },
+  {
+   "yr": 2014,
+   "income": 31587,
+   "flat_90m2": 214380,
+   "years_of_income": 6.8
+  },
+  {
+   "yr": 2015,
+   "income": 31243,
+   "flat_90m2": 222210,
+   "years_of_income": 7.1
+  },
+  {
+   "yr": 2016,
+   "income": 31370,
+   "flat_90m2": 232200,
+   "years_of_income": 7.4
+  },
+  {
+   "yr": 2017,
+   "income": 32451,
+   "flat_90m2": 246150,
+   "years_of_income": 7.6
+  },
+  {
+   "yr": 2018,
+   "income": 33055,
+   "flat_90m2": 271260,
+   "years_of_income": 8.2
+  },
+  {
+   "yr": 2019,
+   "income": 35587,
+   "flat_90m2": 293040,
+   "years_of_income": 8.2
+  },
+  {
+   "yr": 2020,
+   "income": 37051,
+   "flat_90m2": 287100,
+   "years_of_income": 7.7
+  },
+  {
+   "yr": 2021,
+   "income": 37687,
+   "flat_90m2": 297900,
+   "years_of_income": 7.9
+  },
+  {
+   "yr": 2022,
+   "income": 39856,
+   "flat_90m2": 323190,
+   "years_of_income": 8.1
+  },
+  {
+   "yr": 2023,
+   "income": 42926,
+   "flat_90m2": 340380,
+   "years_of_income": 7.9
+  },
+  {
+   "yr": 2024,
+   "income": 44889,
+   "flat_90m2": 380250,
+   "years_of_income": 8.5
+  },
+  {
+   "yr": 2025,
+   "income": 47375,
+   "flat_90m2": 449370,
+   "years_of_income": 9.5
+  }
+ ]
+}
