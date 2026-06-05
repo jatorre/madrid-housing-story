@@ -1,0 +1,92 @@
+{
+ "_provenance": {
+  "catalog": "comunidad-madrid",
+  "dataset": "1005017 (Transacciones inmobiliarias de viviendas)"
+ },
+ "rows": [
+  {
+   "yr": 2004,
+   "transactions": 959292.0
+  },
+  {
+   "yr": 2005,
+   "transactions": 1008603.0
+  },
+  {
+   "yr": 2006,
+   "transactions": 1063656.0
+  },
+  {
+   "yr": 2007,
+   "transactions": 916986.0
+  },
+  {
+   "yr": 2008,
+   "transactions": 620280.0
+  },
+  {
+   "yr": 2009,
+   "transactions": 521232.0
+  },
+  {
+   "yr": 2010,
+   "transactions": 554086.0
+  },
+  {
+   "yr": 2011,
+   "transactions": 394429.0
+  },
+  {
+   "yr": 2012,
+   "transactions": 408882.0
+  },
+  {
+   "yr": 2013,
+   "transactions": 340748.0
+  },
+  {
+   "yr": 2014,
+   "transactions": 418318.0
+  },
+  {
+   "yr": 2015,
+   "transactions": 459144.0
+  },
+  {
+   "yr": 2016,
+   "transactions": 525104.0
+  },
+  {
+   "yr": 2017,
+   "transactions": 612874.0
+  },
+  {
+   "yr": 2018,
+   "transactions": 668182.0
+  },
+  {
+   "yr": 2019,
+   "transactions": 648627.0
+  },
+  {
+   "yr": 2020,
+   "transactions": 554492.0
+  },
+  {
+   "yr": 2021,
+   "transactions": 765326.0
+  },
+  {
+   "yr": 2022,
+   "transactions": 808140.0
+  },
+  {
+   "yr": 2023,
+   "transactions": 714354.0
+  },
+  {
+   "yr": 2024,
+   "transactions": 803824.0
+  }
+ ]
+}

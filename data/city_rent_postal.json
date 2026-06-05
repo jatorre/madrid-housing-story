@@ -1,0 +1,278 @@
+{
+ "_provenance": {
+  "catalog": "comunidad-madrid",
+  "dataset": "1934259 (Alquiler €/m²/mes por código postal, municipio de Madrid)"
+ },
+ "rows": [
+  {
+   "cp": "28001",
+   "barrio": "Salamanca- Goya",
+   "eur_m2_mes": 20.0
+  },
+  {
+   "cp": "28006",
+   "barrio": "Castellana",
+   "eur_m2_mes": 19.5
+  },
+  {
+   "cp": "28010",
+   "barrio": "Almagro",
+   "eur_m2_mes": 18.6
+  },
+  {
+   "cp": "28004",
+   "barrio": "Justicia",
+   "eur_m2_mes": 18.3
+  },
+  {
+   "cp": "28015",
+   "barrio": "Universidad",
+   "eur_m2_mes": 18.0
+  },
+  {
+   "cp": "28003",
+   "barrio": "Chamberí-Ríos Rosas",
+   "eur_m2_mes": 17.8
+  },
+  {
+   "cp": "28009",
+   "barrio": "Ibiza-Niño Jesús",
+   "eur_m2_mes": 17.7
+  },
+  {
+   "cp": "28014",
+   "barrio": "Retiro",
+   "eur_m2_mes": 17.4
+  },
+  {
+   "cp": "28036",
+   "barrio": "Nueva España",
+   "eur_m2_mes": 17.3
+  },
+  {
+   "cp": "28013",
+   "barrio": "Centro",
+   "eur_m2_mes": 17.2
+  },
+  {
+   "cp": "28008",
+   "barrio": "Moncloa",
+   "eur_m2_mes": 17.1
+  },
+  {
+   "cp": "28016",
+   "barrio": "Hispanoamérica-Costillares",
+   "eur_m2_mes": 17.0
+  },
+  {
+   "cp": "28020",
+   "barrio": "Tetuán-Castillejos-Cuatro Caminos",
+   "eur_m2_mes": 16.9
+  },
+  {
+   "cp": "28040",
+   "barrio": "Ciudad Universitaria",
+   "eur_m2_mes": 16.7
+  },
+  {
+   "cp": "28012",
+   "barrio": "Embajadores",
+   "eur_m2_mes": 16.6
+  },
+  {
+   "cp": "28028",
+   "barrio": "Guindalera-Fuente El Berro",
+   "eur_m2_mes": 16.5
+  },
+  {
+   "cp": "28002",
+   "barrio": "Chamartín",
+   "eur_m2_mes": 16.3
+  },
+  {
+   "cp": "28005",
+   "barrio": "Arganzuela",
+   "eur_m2_mes": 16.2
+  },
+  {
+   "cp": "28046",
+   "barrio": "Castilla -Chamartín",
+   "eur_m2_mes": 16.0
+  },
+  {
+   "cp": "28045",
+   "barrio": "Delicias",
+   "eur_m2_mes": 15.7
+  },
+  {
+   "cp": "28007",
+   "barrio": "Adelfas",
+   "eur_m2_mes": 15.2
+  },
+  {
+   "cp": "28023",
+   "barrio": "Aravaca",
+   "eur_m2_mes": 15.1
+  },
+  {
+   "cp": "28039",
+   "barrio": "Bellas Vistas-Valdeacederas",
+   "eur_m2_mes": 15.0
+  },
+  {
+   "cp": "28049",
+   "barrio": "El Goloso",
+   "eur_m2_mes": 14.8
+  },
+  {
+   "cp": "28050",
+   "barrio": "Las Tablas",
+   "eur_m2_mes": 14.6
+  },
+  {
+   "cp": "28043",
+   "barrio": "Hortaleza-Canillas",
+   "eur_m2_mes": 14.2
+  },
+  {
+   "cp": "28055",
+   "barrio": "Valdebebas-Valdefuentes",
+   "eur_m2_mes": 14.1
+  },
+  {
+   "cp": "28029",
+   "barrio": "Tetuán-Valdeacederas-Barrio Del Pilar",
+   "eur_m2_mes": 14.0
+  },
+  {
+   "cp": "28054",
+   "barrio": "Buenavista-La Fortuna",
+   "eur_m2_mes": 13.8
+  },
+  {
+   "cp": "28027",
+   "barrio": "San Juan Bautista",
+   "eur_m2_mes": 13.5
+  },
+  {
+   "cp": "28035",
+   "barrio": "Fuencarral",
+   "eur_m2_mes": 13.5
+  },
+  {
+   "cp": "28051",
+   "barrio": "Villa de Vallecas",
+   "eur_m2_mes": 13.3
+  },
+  {
+   "cp": "28033",
+   "barrio": "Hortaleza-Pinar Del Rey",
+   "eur_m2_mes": 13.2
+  },
+  {
+   "cp": "28042",
+   "barrio": "Barajas-La Alameda de Osuna",
+   "eur_m2_mes": 13.1
+  },
+  {
+   "cp": "28037",
+   "barrio": "San Blas",
+   "eur_m2_mes": 13.1
+  },
+  {
+   "cp": "28034",
+   "barrio": "Tres Olivos",
+   "eur_m2_mes": 13.0
+  },
+  {
+   "cp": "28011",
+   "barrio": "Latina",
+   "eur_m2_mes": 12.7
+  },
+  {
+   "cp": "28017",
+   "barrio": "Ventas-Ciudad Lineal-La Elipa",
+   "eur_m2_mes": 12.4
+  },
+  {
+   "cp": "28019",
+   "barrio": "Opañel-Comillas-San Isidro",
+   "eur_m2_mes": 12.2
+  },
+  {
+   "cp": "28022",
+   "barrio": "San Blas",
+   "eur_m2_mes": 12.1
+  },
+  {
+   "cp": "28031",
+   "barrio": "Villa Vallecas-Santa Eugenia",
+   "eur_m2_mes": 11.8
+  },
+  {
+   "cp": "28053",
+   "barrio": "Entrevías-Puente de Vallecas",
+   "eur_m2_mes": 11.7
+  },
+  {
+   "cp": "28038",
+   "barrio": "Pavones",
+   "eur_m2_mes": 11.6
+  },
+  {
+   "cp": "28030",
+   "barrio": "Moratalaz",
+   "eur_m2_mes": 11.5
+  },
+  {
+   "cp": "28026",
+   "barrio": "Usera",
+   "eur_m2_mes": 11.5
+  },
+  {
+   "cp": "28024",
+   "barrio": "Campamento",
+   "eur_m2_mes": 11.4
+  },
+  {
+   "cp": "28025",
+   "barrio": "Carabanchel-Abrantes",
+   "eur_m2_mes": 11.2
+  },
+  {
+   "cp": "28018",
+   "barrio": "Palomeras",
+   "eur_m2_mes": 11.1
+  },
+  {
+   "cp": "28052",
+   "barrio": "El Cañaveral",
+   "eur_m2_mes": 11.0
+  },
+  {
+   "cp": "28047",
+   "barrio": "Aluche-Vista Alegre",
+   "eur_m2_mes": 10.9
+  },
+  {
+   "cp": "28032",
+   "barrio": "Vicálvaro- Valdebernardo",
+   "eur_m2_mes": 10.9
+  },
+  {
+   "cp": "28044",
+   "barrio": "Cuatrovientos",
+   "eur_m2_mes": 10.8
+  },
+  {
+   "cp": "28021",
+   "barrio": "Villaverde-S. Cristóbal de Los Ángeles",
+   "eur_m2_mes": 10.2
+  },
+  {
+   "cp": "28041",
+   "barrio": "Orcasitas-San Fermín",
+   "eur_m2_mes": 10.1
+  }
+ ]
+}

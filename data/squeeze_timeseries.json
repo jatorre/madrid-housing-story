@@ -1,0 +1,233 @@
+{
+ "_provenance": {
+  "catalog": "comunidad-madrid",
+  "datasets": {
+   "price": "1004050 (valor tasado €/m², Madrid municipio)",
+   "permits": "1006023 (visados dirección obra nueva, region total)"
+  }
+ },
+ "price_eur_m2_madrid": [
+  {
+   "yr": 2005,
+   "eur_m2": 3504.0
+  },
+  {
+   "yr": 2006,
+   "eur_m2": 3701.0
+  },
+  {
+   "yr": 2007,
+   "eur_m2": 3845.0
+  },
+  {
+   "yr": 2008,
+   "eur_m2": 3775.0
+  },
+  {
+   "yr": 2009,
+   "eur_m2": 3422.0
+  },
+  {
+   "yr": 2010,
+   "eur_m2": 3205.0
+  },
+  {
+   "yr": 2011,
+   "eur_m2": 2883.0
+  },
+  {
+   "yr": 2012,
+   "eur_m2": 2582.0
+  },
+  {
+   "yr": 2013,
+   "eur_m2": 2432.0
+  },
+  {
+   "yr": 2014,
+   "eur_m2": 2382.0
+  },
+  {
+   "yr": 2015,
+   "eur_m2": 2469.0
+  },
+  {
+   "yr": 2016,
+   "eur_m2": 2580.0
+  },
+  {
+   "yr": 2017,
+   "eur_m2": 2735.0
+  },
+  {
+   "yr": 2018,
+   "eur_m2": 3014.0
+  },
+  {
+   "yr": 2019,
+   "eur_m2": 3256.0
+  },
+  {
+   "yr": 2020,
+   "eur_m2": 3190.0
+  },
+  {
+   "yr": 2021,
+   "eur_m2": 3310.0
+  },
+  {
+   "yr": 2022,
+   "eur_m2": 3591.0
+  },
+  {
+   "yr": 2023,
+   "eur_m2": 3782.0
+  },
+  {
+   "yr": 2024,
+   "eur_m2": 4225.0
+  },
+  {
+   "yr": 2025,
+   "eur_m2": 4993.0
+  }
+ ],
+ "newbuild_permits_region": [
+  {
+   "yr": 1992,
+   "dwellings": 31044.0
+  },
+  {
+   "yr": 1993,
+   "dwellings": 31452.0
+  },
+  {
+   "yr": 1994,
+   "dwellings": 41805.0
+  },
+  {
+   "yr": 1995,
+   "dwellings": 53128.0
+  },
+  {
+   "yr": 1996,
+   "dwellings": 37101.0
+  },
+  {
+   "yr": 1997,
+   "dwellings": 44316.0
+  },
+  {
+   "yr": 1998,
+   "dwellings": 60709.0
+  },
+  {
+   "yr": 1999,
+   "dwellings": 59510.0
+  },
+  {
+   "yr": 2000,
+   "dwellings": 57638.0
+  },
+  {
+   "yr": 2001,
+   "dwellings": 55713.0
+  },
+  {
+   "yr": 2002,
+   "dwellings": 66488.0
+  },
+  {
+   "yr": 2003,
+   "dwellings": 73325.0
+  },
+  {
+   "yr": 2004,
+   "dwellings": 67137.0
+  },
+  {
+   "yr": 2005,
+   "dwellings": 63132.0
+  },
+  {
+   "yr": 2006,
+   "dwellings": 65812.0
+  },
+  {
+   "yr": 2007,
+   "dwellings": 45930.0
+  },
+  {
+   "yr": 2008,
+   "dwellings": 31215.0
+  },
+  {
+   "yr": 2009,
+   "dwellings": 16333.0
+  },
+  {
+   "yr": 2010,
+   "dwellings": 14224.0
+  },
+  {
+   "yr": 2011,
+   "dwellings": 17147.0
+  },
+  {
+   "yr": 2012,
+   "dwellings": 6526.0
+  },
+  {
+   "yr": 2013,
+   "dwellings": 6196.0
+  },
+  {
+   "yr": 2014,
+   "dwellings": 7775.0
+  },
+  {
+   "yr": 2015,
+   "dwellings": 11210.0
+  },
+  {
+   "yr": 2016,
+   "dwellings": 16561.0
+  },
+  {
+   "yr": 2017,
+   "dwellings": 19166.0
+  },
+  {
+   "yr": 2018,
+   "dwellings": 22340.0
+  },
+  {
+   "yr": 2019,
+   "dwellings": 22130.0
+  },
+  {
+   "yr": 2020,
+   "dwellings": 16109.0
+  },
+  {
+   "yr": 2021,
+   "dwellings": 18294.0
+  },
+  {
+   "yr": 2022,
+   "dwellings": 20710.0
+  },
+  {
+   "yr": 2023,
+   "dwellings": 16230.0
+  },
+  {
+   "yr": 2024,
+   "dwellings": 18614.0
+  },
+  {
+   "yr": 2025,
+   "dwellings": 18568.0
+  }
+ ]
+}

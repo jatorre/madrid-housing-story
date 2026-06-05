@@ -1,0 +1,903 @@
+{
+ "_provenance": {
+  "catalog": "comunidad-madrid",
+  "dataset": "1003254 (% viviendas vacías, Censo, by municipio)"
+ },
+ "rows": [
+  {
+   "yr": 2001,
+   "nombre": "Navalagamella",
+   "pct_vacias": 46.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Hiruela (La)",
+   "pct_vacias": 38.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villavieja del Lozoya",
+   "pct_vacias": 36.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Somosierra",
+   "pct_vacias": 35.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdaracete",
+   "pct_vacias": 33.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Arroyomolinos",
+   "pct_vacias": 33.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Ajalvir",
+   "pct_vacias": 28.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Piñuécar-Gandullas",
+   "pct_vacias": 27.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Pozuelo del Rey",
+   "pct_vacias": 27.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Perales de Tajuña",
+   "pct_vacias": 26.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Casarrubuelos",
+   "pct_vacias": 25.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villaconejos",
+   "pct_vacias": 25.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Loeches",
+   "pct_vacias": 25.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "San Agustín del Guadalix",
+   "pct_vacias": 24.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Montejo de la Sierra",
+   "pct_vacias": 24.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Cobeña",
+   "pct_vacias": 24.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Ciempozuelos",
+   "pct_vacias": 24.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Zarzalejo",
+   "pct_vacias": 23.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Patones",
+   "pct_vacias": 23.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Morata de Tajuña",
+   "pct_vacias": 23.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Pezuela de las Torres",
+   "pct_vacias": 22.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "San Martín de Valdeiglesias",
+   "pct_vacias": 22.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villanueva del Pardillo",
+   "pct_vacias": 22.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villar del Olmo",
+   "pct_vacias": 21.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdepiélagos",
+   "pct_vacias": 21.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Corpa",
+   "pct_vacias": 21.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Meco",
+   "pct_vacias": 21.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Torres de la Alameda",
+   "pct_vacias": 21.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villarejo de Salvanés",
+   "pct_vacias": 21.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Robledillo de la Jara",
+   "pct_vacias": 20.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Buitrago del Lozoya",
+   "pct_vacias": 19.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Navas del Rey",
+   "pct_vacias": 19.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Rozas de Madrid (Las)",
+   "pct_vacias": 19.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villanueva de la Cañada",
+   "pct_vacias": 19.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Alameda del Valle",
+   "pct_vacias": 19.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Aranjuez",
+   "pct_vacias": 18.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Anchuelo",
+   "pct_vacias": 18.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdemoro",
+   "pct_vacias": 18.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "San Martín de la Vega",
+   "pct_vacias": 18.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdilecha",
+   "pct_vacias": 18.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Griñón",
+   "pct_vacias": 18.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Colmenar Viejo",
+   "pct_vacias": 18.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdelaguna",
+   "pct_vacias": 18.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Belmonte de Tajo",
+   "pct_vacias": 18.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Pinilla del Valle",
+   "pct_vacias": 17.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdetorres de Jarama",
+   "pct_vacias": 17.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Guadarrama",
+   "pct_vacias": 17.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villaviciosa de Odón",
+   "pct_vacias": 17.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Chinchón",
+   "pct_vacias": 17.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Moraleja de Enmedio",
+   "pct_vacias": 16.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Velilla de San Antonio",
+   "pct_vacias": 16.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Camarma de Esteruelas",
+   "pct_vacias": 16.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Santorcaz",
+   "pct_vacias": 16.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Orusco de Tajuña",
+   "pct_vacias": 16.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Navalcarnero",
+   "pct_vacias": 16.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "San Lorenzo de El Escorial",
+   "pct_vacias": 16.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Boadilla del Monte",
+   "pct_vacias": 15.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Tielmes",
+   "pct_vacias": 15.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villamantilla",
+   "pct_vacias": 15.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Sevilla la Nueva",
+   "pct_vacias": 15.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Estremera",
+   "pct_vacias": 15.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Collado Mediano",
+   "pct_vacias": 15.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Arganda del Rey",
+   "pct_vacias": 14.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Majadahonda",
+   "pct_vacias": 14.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Titulcia",
+   "pct_vacias": 14.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Mejorada del Campo",
+   "pct_vacias": 14.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Cubas de la Sagra",
+   "pct_vacias": 14.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villamanta",
+   "pct_vacias": 14.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Algete",
+   "pct_vacias": 14.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdeavero",
+   "pct_vacias": 14.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Colmenar de Oreja",
+   "pct_vacias": 14.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Parla",
+   "pct_vacias": 14.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Madarcos",
+   "pct_vacias": 14.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valverde de Alcalá",
+   "pct_vacias": 14.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Humanes de Madrid",
+   "pct_vacias": 13.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Santos de la Humosa (Los)",
+   "pct_vacias": 13.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Chapinería",
+   "pct_vacias": 13.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Molar (El)",
+   "pct_vacias": 13.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villamanrique de Tajo",
+   "pct_vacias": 13.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Daganzo de Arriba",
+   "pct_vacias": 12.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Madrid",
+   "pct_vacias": 12.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "San Sebastián de los Reyes",
+   "pct_vacias": 12.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Puentes Viejas",
+   "pct_vacias": 12.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Ribatejada",
+   "pct_vacias": 12.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdeolmos-Alalpardo",
+   "pct_vacias": 12.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Torrelaguna",
+   "pct_vacias": 12.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Cercedilla",
+   "pct_vacias": 12.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "San Fernando de Henares",
+   "pct_vacias": 12.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Coslada",
+   "pct_vacias": 12.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Fuentidueña de Tajo",
+   "pct_vacias": 12.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Ambite",
+   "pct_vacias": 11.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Galapagar",
+   "pct_vacias": 11.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Fuente el Saz de Jarama",
+   "pct_vacias": 11.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Pedrezuela",
+   "pct_vacias": 11.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Alcorcón",
+   "pct_vacias": 11.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Carabaña",
+   "pct_vacias": 11.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Collado Villalba",
+   "pct_vacias": 11.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Paracuellos de Jarama",
+   "pct_vacias": 11.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Alcalá de Henares",
+   "pct_vacias": 11.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Escorial (El)",
+   "pct_vacias": 10.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villalbilla",
+   "pct_vacias": 10.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Móstoles",
+   "pct_vacias": 10.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Brunete",
+   "pct_vacias": 10.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Horcajuelo de la Sierra",
+   "pct_vacias": 10.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Serranillos del Valle",
+   "pct_vacias": 10.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Torrejón de Velasco",
+   "pct_vacias": 10.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Álamo (El)",
+   "pct_vacias": 10.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Torremocha de Jarama",
+   "pct_vacias": 10.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Torrejón de Ardoz",
+   "pct_vacias": 9.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Brea de Tajo",
+   "pct_vacias": 9.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Cabanillas de la Sierra",
+   "pct_vacias": 9.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Campo Real",
+   "pct_vacias": 9.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Santa María de la Alameda",
+   "pct_vacias": 9.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Manzanares el Real",
+   "pct_vacias": 9.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Alpedrete",
+   "pct_vacias": 9.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Pinto",
+   "pct_vacias": 8.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Fuenlabrada",
+   "pct_vacias": 8.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Pozuelo de Alarcón",
+   "pct_vacias": 8.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Leganés",
+   "pct_vacias": 8.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Torrelodones",
+   "pct_vacias": 8.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Torrejón de la Calzada",
+   "pct_vacias": 8.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Getafe",
+   "pct_vacias": 8.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Cadalso de los Vidrios",
+   "pct_vacias": 8.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Colmenar del Arroyo",
+   "pct_vacias": 8.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Puebla de la Sierra",
+   "pct_vacias": 8.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Soto del Real",
+   "pct_vacias": 7.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Molinos (Los)",
+   "pct_vacias": 7.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Fresnedillas de la Oliva",
+   "pct_vacias": 7.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Berrueco (El)",
+   "pct_vacias": 7.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Rivas-Vaciamadrid",
+   "pct_vacias": 6.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdemorillo",
+   "pct_vacias": 6.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Fresno de Torote",
+   "pct_vacias": 6.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Boalo (El)",
+   "pct_vacias": 6.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Miraflores de la Sierra",
+   "pct_vacias": 6.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Moralzarzal",
+   "pct_vacias": 6.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Alcobendas",
+   "pct_vacias": 6.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Talamanca de Jarama",
+   "pct_vacias": 5.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Pelayos de la Presa",
+   "pct_vacias": 5.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Prádena del Rincón",
+   "pct_vacias": 5.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Colmenarejo",
+   "pct_vacias": 4.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Horcajo de la Sierra-Aoslos",
+   "pct_vacias": 4.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Rozas de Puerto Real",
+   "pct_vacias": 4.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Tres Cantos",
+   "pct_vacias": 4.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Hoyo de Manzanares",
+   "pct_vacias": 4.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Venturada",
+   "pct_vacias": 4.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Navacerrada",
+   "pct_vacias": 3.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villanueva de Perales",
+   "pct_vacias": 3.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Berzosa del Lozoya",
+   "pct_vacias": 3.8
+  },
+  {
+   "yr": 2001,
+   "nombre": "Vellón (El)",
+   "pct_vacias": 3.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Nuevo Baztán",
+   "pct_vacias": 3.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Guadalix de la Sierra",
+   "pct_vacias": 3.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Navarredonda y San Mamés",
+   "pct_vacias": 3.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Villa del Prado",
+   "pct_vacias": 3.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Rascafría",
+   "pct_vacias": 3.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Braojos",
+   "pct_vacias": 2.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Batres",
+   "pct_vacias": 2.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Bustarviejo",
+   "pct_vacias": 2.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Gargantilla del Lozoya y Pinilla de Buitrago",
+   "pct_vacias": 2.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Becerril de la Sierra",
+   "pct_vacias": 2.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Lozoya",
+   "pct_vacias": 1.9
+  },
+  {
+   "yr": 2001,
+   "nombre": "Olmeda de las Fuentes",
+   "pct_vacias": 1.6
+  },
+  {
+   "yr": 2001,
+   "nombre": "Acebeda (La)",
+   "pct_vacias": 1.5
+  },
+  {
+   "yr": 2001,
+   "nombre": "Cabrera (La)",
+   "pct_vacias": 1.3
+  },
+  {
+   "yr": 2001,
+   "nombre": "Robledo de Chavela",
+   "pct_vacias": 1.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Garganta de los Montes",
+   "pct_vacias": 1.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Redueña",
+   "pct_vacias": 0.7
+  },
+  {
+   "yr": 2001,
+   "nombre": "Cenicientos",
+   "pct_vacias": 0.4
+  },
+  {
+   "yr": 2001,
+   "nombre": "Canencia",
+   "pct_vacias": 0.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdemanco",
+   "pct_vacias": 0.2
+  },
+  {
+   "yr": 2001,
+   "nombre": "Quijorna",
+   "pct_vacias": 0.1
+  },
+  {
+   "yr": 2001,
+   "nombre": "Aldea del Fresno",
+   "pct_vacias": 0.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Atazar (El)",
+   "pct_vacias": 0.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Cervera de Buitrago",
+   "pct_vacias": 0.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Gascones",
+   "pct_vacias": 0.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Lozoyuela-Navas-Sieteiglesias",
+   "pct_vacias": 0.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Navalafuente",
+   "pct_vacias": 0.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Robregordo",
+   "pct_vacias": 0.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Serna del Monte (La)",
+   "pct_vacias": 0.0
+  },
+  {
+   "yr": 2001,
+   "nombre": "Valdemaqueda",
+   "pct_vacias": 0.0
+  }
+ ]
+}
